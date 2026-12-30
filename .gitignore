@@ -1,0 +1,29 @@
+# Secrets & local configuration
+.env
+*.local.env
+
+# Runtime outputs & production data (never commit real master data)
+master_data.csv
+*.log
+*.log.*
+*.tmp
+.master_data_*.tmp
+
+# Excel workbooks containing real data & temporary lock files
+~$*.xlsx
+~$*.xlsm
+KiemKe_RFID.xlsm
+
+# Python artifacts & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
